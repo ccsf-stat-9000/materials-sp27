@@ -100,22 +100,14 @@ Adult heights in a sample have mean $\mu = 64$ inches and standard deviation $\s
 #v(4cm)
 ```
 
-:::{prompt} Optional: check with Python
-:label: m03-python
-The code below solves Example 1. What would you change to check Station 1, part 1?
-
-```{code} python
-scores = [68, 72, 81]
-target_average = 75
-n_tests = len(scores) + 1
-needed = target_average * n_tests - sum(scores)
-print("Score needed:", needed)
-print("Check:", (sum(scores) + needed) / n_tests)
-```
+:::{prompt} Check with your calculator
+:label: m03-calc
+1. **Station 1:** Press `[data]` and type the four quiz scores and your answer into L1, pressing `[enter]` after each. Then press `[2nd]` `[data]` (stat), choose **1-Var Stats**, and find $\bar{x}$. Is it 78?
+2. **Station 3:** Check your height for $z = -2$ by evaluating $(x - 64) \div 3$. Use parentheses around $x - 64$. What happens if you leave them out?
 :::
 
 ```{raw:typst}
-#v(1.5cm)
+#v(2.5cm)
 ```
 
 # Exit Reflection

@@ -57,6 +57,13 @@ The symbol $\sum$ means "add them all up."
 
 Then $20 \div (5 - 1) = 5$ and $s = \sqrt{5} \approx 2.24$. **Built-in check:** the deviations always add to 0. If yours do not, check your mean.
 
+:::{tip} On the TI-30XS MultiView
+:icon: false
+- **Negative numbers:** use `[(−)]` for a negative sign, not the subtraction key `[−]`. Starting with `[−]` subtracts from your last answer.
+- **Squares:** `[x²]`. **Square roots:** `[2nd]` `[x²]` opens the √ symbol; everything you type goes under the root until you press `[►]`.
+- **Decimals:** if an answer shows a fraction or a square root, press `[◄►]` to see the decimal.
+:::
+
 # Group Activity: Deviation Table Relay
 
 Work in groups of 3 or 4. Each person owns one column of the table, then passes the worksheet on. The **checker** confirms the deviations add to 0.
@@ -85,8 +92,8 @@ Commute times (minutes): 12, 15, 20, 25, 28.
 
 :::{prompt} Calculator traps
 :label: m02-traps
-1. Evaluate $\sqrt{178 \div 4}$ and $\sqrt{178} \div 4$. Are they the same? Which one matches [](#eq-sd)?
-2. Type `-8^2` into your calculator **without** parentheses. What does it show? Then type `(-8)^2`.
+1. Evaluate $\sqrt{178 \div 4}$ and $\sqrt{178} \div 4$ on your calculator. For the second one, press `[►]` to leave the square root before `[÷]` `4`. Are they the same? Which one matches [](#eq-sd)?
+2. Type `[(−)]` `8` `[x²]` `[enter]`. What does it show? Then type `[(]` `[(−)]` `8` `[)]` `[x²]` `[enter]`.
 :::
 
 ```{raw:typst}
@@ -102,31 +109,18 @@ Without calculating, would you guess $s$ for the commute times is closer to 1, 7
 #v(2.5cm)
 ```
 
-:::{prompt} Optional: check with technology
-:label: m02-tech
-Check your work for the commute times with a spreadsheet or with Python (the language used in MATH 108). What does each one give for $s$?
+:::{prompt} Check with your calculator
+:label: m02-calc
+Your TI-30XS MultiView can find $\bar{x}$ and $s$ for you.
 
-Spreadsheet, with the commute times in cells B2 to B6:
-
-```text
-C2:  =(B2-AVERAGE($B$2:$B$6))^2      then fill down to C6
-C7:  =SQRT(SUM(C2:C6)/(COUNT(B2:B6)-1))
-Built-in check:  =STDEV.S(B2:B6)
-```
-
-Python:
-
-```{code} python
-times = [12, 15, 20, 25, 28]
-mean = sum(times) / len(times)
-squared = [(x - mean) ** 2 for x in times]
-s = (sum(squared) / (len(times) - 1)) ** 0.5
-print(mean, sum(squared), round(s, 2))
-```
+1. Press `[data]`. Type each commute time into L1, pressing `[enter]` after each one.
+2. Press `[2nd]` `[data]` (stat) and choose **1-Var Stats**. Set DATA to L1 and FRQ to ONE, then choose **CALC**.
+3. Scroll to find $\bar{x}$ and $S_x$. Do they match your table?
+4. The calculator also shows $\sigma_x$. Why is it smaller than $S_x$? Hint: compare $178 \div 4$ with $178 \div 5$.
 :::
 
 ```{raw:typst}
-#v(1.5cm)
+#v(2.5cm)
 ```
 
 # Exit Reflection

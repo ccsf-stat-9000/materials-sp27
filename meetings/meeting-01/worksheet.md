@@ -39,6 +39,13 @@ $$ (eq-percent)
 
 Every proportion needs a stated whole. Before you divide, ask: **out of how many?**
 
+:::{tip} On the TI-30XS MultiView
+:icon: false
+- **Fraction:** `38` `[n/d]` `80` `[enter]` shows $\frac{19}{40}$, already simplified.
+- **Decimal:** press the answer toggle key `[◄►]` to switch between $\frac{19}{40}$ and 0.475.
+- **Percent of a number:** `15` `[2nd]` `[%]` `[×]` `40` `[enter]` gives 6.
+:::
+
 # Group Activity: Percent Detective
 
 Work in groups of 3 or 4. Rotate roles after each prompt.
@@ -63,7 +70,7 @@ A survey of 80 students asked, "How do you usually get to campus?"
 
 :::{prompt}
 :label: m01-table
-Complete the table. Simplify each fraction, then round each percent to the nearest whole percent. Add the rounded percents. Is the total 100%? Why or why not?
+Complete the table. Simplify each fraction (the `[n/d]` key does this for you), then round each percent to the nearest whole percent. Add the rounded percents. Is the total 100%? Why or why not?
 
 | Mode | Fraction | Decimal | Percent | Rounded percent |
 | --- | --- | --- | --- | --- |

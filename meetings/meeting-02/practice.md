@@ -36,7 +36,7 @@ The mean is $\bar{x} = 15$. Find $(x - \bar{x})^2$ for $x = 11$, $x = 15$, and $
 
 :::{prompt} Evaluate the standard deviation
 :label: m02-p-sd
-For the data 4, 7, 7, 10, 12, find $\bar{x}$, build a deviation table, and evaluate the formula below. Round to two decimal places.
+For the data 4, 7, 7, 10, 12, find $\bar{x}$, build a deviation table, and evaluate the formula below. Round to two decimal places, then check your answer with **1-Var Stats** on your calculator ($S_x$).
 
 $$
 s = \sqrt{\frac{\sum (x - \bar{x})^2}{n - 1}}
