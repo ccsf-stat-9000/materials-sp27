@@ -102,8 +102,13 @@ Adult heights in a sample have mean $\mu = 64$ inches and standard deviation $\s
 
 :::{prompt} Check with your calculator
 :label: m03-calc
-1. **Station 1:** Press `[data]` and type the four quiz scores and your answer into L1, pressing `[enter]` after each. Then press `[2nd]` `[data]` (stat), choose **1-Var Stats**, and find $\bar{x}$. Is it 78?
+1. **Station 1:** Enter the four quiz scores and your answer as a data list and find the mean. Is it 78? (Steps are below.)
 2. **Station 3:** Check your height for $z = -2$ by evaluating $(x - 64) \div 3$. Use parentheses around $x - 64$. What happens if you leave them out?
+
+**Steps for finding the mean:**
+
+```{include} ../../technology/one-var-stats.md
+```
 :::
 
 ```{raw:typst}

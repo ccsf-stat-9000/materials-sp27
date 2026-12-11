@@ -57,11 +57,10 @@ The symbol $\sum$ means "add them all up."
 
 Then $20 \div (5 - 1) = 5$ and $s = \sqrt{5} \approx 2.24$. **Built-in check:** the deviations always add to 0. If yours do not, check your mean.
 
-:::{tip} On the TI-30XS MultiView
+:::{tip} On your calculator
 :icon: false
-- **Negative numbers:** use `[(−)]` for a negative sign, not the subtraction key `[−]`. Starting with `[−]` subtracts from your last answer.
-- **Squares:** `[x²]`. **Square roots:** `[2nd]` `[x²]` opens the √ symbol; everything you type goes under the root until you press `[►]`.
-- **Decimals:** if an answer shows a fraction or a square root, press `[◄►]` to see the decimal.
+```{include} ../../technology/negatives-and-roots.md
+```
 :::
 
 # Group Activity: Deviation Table Relay
@@ -92,8 +91,8 @@ Commute times (minutes): 12, 15, 20, 25, 28.
 
 :::{prompt} Calculator traps
 :label: m02-traps
-1. Evaluate $\sqrt{178 \div 4}$ and $\sqrt{178} \div 4$ on your calculator. For the second one, press `[►]` to leave the square root before `[÷]` `4`. Are they the same? Which one matches [](#eq-sd)?
-2. Type `[(−)]` `8` `[x²]` `[enter]`. What does it show? Then type `[(]` `[(−)]` `8` `[)]` `[x²]` `[enter]`.
+1. Evaluate $\sqrt{178 \div 4}$ and $\sqrt{178} \div 4$ on your calculator. For the second one, make sure only 178 is under the square root. Are they the same? Which one matches [](#eq-sd)?
+2. Enter $-8^2$ using the negative key and no parentheses. What does it show? Then enter $(-8)^2$.
 :::
 
 ```{raw:typst}
@@ -111,12 +110,12 @@ Without calculating, would you guess $s$ for the commute times is closer to 1, 7
 
 :::{prompt} Check with your calculator
 :label: m02-calc
-Your TI-30XS MultiView can find $\bar{x}$ and $s$ for you.
+Your calculator can find $\bar{x}$ and $s$ for you. Enter the commute times and run its statistics function:
 
-1. Press `[data]`. Type each commute time into L1, pressing `[enter]` after each one.
-2. Press `[2nd]` `[data]` (stat) and choose **1-Var Stats**. Set DATA to L1 and FRQ to ONE, then choose **CALC**.
-3. Scroll to find $\bar{x}$ and $S_x$. Do they match your table?
-4. The calculator also shows $\sigma_x$. Why is it smaller than $S_x$? Hint: compare $178 \div 4$ with $178 \div 5$.
+```{include} ../../technology/one-var-stats.md
+```
+
+Do $\bar{x}$ and $s$ match your table? The calculator also gives a population standard deviation. Why is it smaller than $s$? Hint: compare $178 \div 4$ with $178 \div 5$.
 :::
 
 ```{raw:typst}

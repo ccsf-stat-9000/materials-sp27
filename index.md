@@ -48,4 +48,4 @@ Links appear as each meeting's materials are posted.
 | 33 | Mon, May 24 | Project/Presentation | Coming soon | |
 | 34 | Wed, May 26 | No meeting | | |
 
-See [Course Structure](course-structure.md) for the full semester plan, how each 50-minute meeting runs, and the roles you may take in your group.
+See [Course Structure](course-structure.md) for the full semester plan, how each 50-minute meeting runs, and the roles you may take in your group. The [Technology Guide](technology/guide.md) ([PDF](exports/technology_guide.pdf)) has every calculator step used in class.

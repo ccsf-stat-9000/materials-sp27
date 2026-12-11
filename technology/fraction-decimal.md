@@ -1,0 +1,2 @@
+- **Fraction:** `38` `[n/d]` `80` `[enter]` shows $\frac{19}{40}$. The calculator simplifies fractions for you.
+- **Decimal:** press the answer toggle key `[◄►]` to switch between $\frac{19}{40}$ and 0.475.

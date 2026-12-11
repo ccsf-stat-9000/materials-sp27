@@ -1,0 +1,2 @@
+- **Percent of a number:** type the percent, then `[2nd]` `[%]`. For 15% of 40: `15` `[2nd]` `[%]` `[×]` `40` `[enter]` gives 6.
+- **Whole from a part and a percent:** for "12 is 15% of what?": `12` `[÷]` `15` `[2nd]` `[%]` `[enter]` gives 80.

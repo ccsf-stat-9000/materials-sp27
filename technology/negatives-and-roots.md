@@ -1,0 +1,3 @@
+- **Negative numbers:** use `[(−)]` for a negative sign, not the subtraction key `[−]`. Starting with `[−]` subtracts from your last answer.
+- **Squares:** `[x²]`. **Square roots:** `[2nd]` `[x²]` opens the √ symbol; everything you type goes under the root until you press `[►]`.
+- **Decimals:** if an answer shows a fraction or a square root, press `[◄►]` to see the decimal.

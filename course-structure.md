@@ -71,7 +71,7 @@ Roles are printed on every handout so new students can join without extra explan
 ## Open entry, open exit design rules
 
 - Each handout repeats the definitions it needs in a **Words to know** box.
-- Every dataset is printed on the handout. Calculator steps are written for the TI-30XS MultiView, and every problem can also be done by hand.
+- Every dataset is printed on the handout. Calculator steps come from the [Technology Guide](technology/guide.md), and every problem can also be done by hand.
 - Every meeting has a short success-strategy spotlight, so SLO A is met no matter which meetings a student attends.
 - Optional practice is never graded. It comes with an answer key so students can check their own work.
 

@@ -15,6 +15,7 @@ project:
   toc:
     - file: index.md
     - file: course-structure.md
+    - file: technology/guide.md
     - title: "Meeting 01: Numbers You Already Use"
       children:
         - file: meetings/meeting-01/worksheet.md
