@@ -1,0 +1,35 @@
+/* flexible-exercise.css
+ *
+ * Grey color scheme for the "prompt" and "expanded-response" boxes produced by
+ * flexible-exercise.mjs (they normally inherit the same blue used by MyST's
+ * default `note` admonition, since that's what they're built on).
+ *
+ * Register this file in myst.yml:
+ *
+ *   site:
+ *     options:
+ *       style: ./flexible-exercise.css
+ *
+ * If you already have a custom stylesheet, just paste these rules into it
+ * instead of adding a second `style:` entry (MyST only takes one).
+ */
+
+.myst-flexible-box {
+  border-color: #9ca3af !important; /* gray-400 */
+}
+
+.myst-flexible-box .myst-admonition-header {
+  background-color: #f3f4f6 !important; /* gray-100 */
+  color: #374151 !important; /* gray-700 */
+}
+
+/* MyST's site theme uses Tailwind's class-based dark mode (a `dark` class
+   on an ancestor element), so these rules mirror the light ones above. */
+.dark .myst-flexible-box {
+  border-color: #6b7280 !important; /* gray-500 */
+}
+
+.dark .myst-flexible-box .myst-admonition-header {
+  background-color: #1f2937 !important; /* gray-800 */
+  color: #d1d5db !important; /* gray-300 */
+}
