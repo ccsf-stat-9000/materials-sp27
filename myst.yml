@@ -20,14 +20,6 @@ project:
       children:
         - file: meetings/meeting-01/worksheet.md
         - file: meetings/meeting-01/practice.md
-    - title: "Meeting 02: Operations Inside Statistics Formulas"
-      children:
-        - file: meetings/meeting-02/worksheet.md
-        - file: meetings/meeting-02/practice.md
-    - title: "Meeting 03: Finding the Unknown"
-      children:
-        - file: meetings/meeting-03/worksheet.md
-        - file: meetings/meeting-03/practice.md
 site:
   template: book-theme
   options:

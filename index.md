@@ -14,8 +14,8 @@ Links appear as each meeting's materials are posted.
 | Meeting | Date | Lesson | In class | Optional practice |
 | --- | --- | --- | --- | --- |
 | 01 | Wed, Jan 20 | [Numbers You Already Use](meetings/meeting-01/worksheet.md) | [Worksheet](exports/meeting01_worksheet_student.pdf) | [Practice](exports/meeting01_practice_student.pdf), [answers](exports/meeting01_practice.pdf) |
-| 02 | Mon, Jan 25 | [Operations Inside Statistics Formulas](meetings/meeting-02/worksheet.md) | [Worksheet](exports/meeting02_worksheet_student.pdf) | [Practice](exports/meeting02_practice_student.pdf), [answers](exports/meeting02_practice.pdf) |
-| 03 | Wed, Jan 27 | [Finding the Unknown](meetings/meeting-03/worksheet.md) | [Worksheet](exports/meeting03_worksheet_student.pdf) | [Practice](exports/meeting03_practice_student.pdf), [answers](exports/meeting03_practice.pdf) |
+| 02 | Mon, Jan 25 | Operations Inside Statistics Formulas | Coming soon | |
+| 03 | Wed, Jan 27 | Finding the Unknown | Coming soon | |
 | 04 | Mon, Feb 1 | Ratios, Rates and Proportions | Coming soon | |
 | 05 | Wed, Feb 3 | Functions and Graphs | Coming soon | |
 | 06 | Mon, Feb 8 | Types of Data and How We Collect It | Coming soon | |
@@ -29,8 +29,8 @@ Links appear as each meeting's materials are posted.
 | 14 | Wed, Mar 10 | The Normal Curve and Sampling | Coming soon | |
 | 15 | Mon, Mar 15 | Estimation, Margin of Error and Prediction | Coming soon | |
 | 16 | Wed, Mar 17 | [Numbers You Already Use](meetings/meeting-01/worksheet.md) | [Worksheet](exports/meeting01_worksheet_student.pdf) | [Practice](exports/meeting01_practice_student.pdf), [answers](exports/meeting01_practice.pdf) |
-| 17 | Mon, Mar 22 | [Operations Inside Statistics Formulas](meetings/meeting-02/worksheet.md) | [Worksheet](exports/meeting02_worksheet_student.pdf) | [Practice](exports/meeting02_practice_student.pdf), [answers](exports/meeting02_practice.pdf) |
-| 18 | Wed, Mar 24 | [Finding the Unknown](meetings/meeting-03/worksheet.md) | [Worksheet](exports/meeting03_worksheet_student.pdf) | [Practice](exports/meeting03_practice_student.pdf), [answers](exports/meeting03_practice.pdf) |
+| 17 | Mon, Mar 22 | Operations Inside Statistics Formulas | Coming soon | |
+| 18 | Wed, Mar 24 | Finding the Unknown | Coming soon | |
 | 19 | Mon, Apr 5 | Ratios, Rates and Proportions | Coming soon | |
 | 20 | Wed, Apr 7 | Functions and Graphs | Coming soon | |
 | 21 | Mon, Apr 12 | Types of Data and How We Collect It | Coming soon | |

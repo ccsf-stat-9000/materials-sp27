@@ -11,7 +11,7 @@ Spring 2027 meets Mondays and Wednesdays. Meetings 01 to 15 cover the full set o
 | 01 | Wed, Jan 20 | Numbers You Already Use | Fractions, decimals, percents from survey counts; converting and rounding; "part of a whole" |
 | 02 | Mon, Jan 25 | Operations Inside Statistics Formulas | Signed numbers, order of operations, squares and square roots, evaluating expressions like (x − mean)² |
 | 03 | Wed, Jan 27 | Finding the Unknown | Solving linear equations; "what score do I need for a 75 average"; solving z = (x − mean)/SD for x |
-| 04 | Mon, Feb 1 | Ratios, Rates and Proportions | Rates per 1,000, percent change, comparing groups of different sizes, unit conversions |
+| 04 | Mon, Feb 1 | Ratios, Rates and Proportions | Rates per 1,000, percent change, comparing groups of different sizes, unit conversions, scientific notation (reading calculator and Python output such as 2.3E-5) |
 | 05 | Wed, Feb 3 | Functions and Graphs | Formulas and substitution; a line y = a + bx as a model; evaluate and interpret; Meaning of slope and intercept |
 | 06 | Mon, Feb 8 | Types of Data and How We Collect It | Categorical vs quantitative; observational study vs experiment; sampling methods and bias |
 | 07 | Wed, Feb 10 | Organizing Data in a Spreadsheet | Rows as cases, columns as variables; cleaning; SUM, AVERAGE, COUNT; sort and filter (paper version available) |
@@ -26,7 +26,7 @@ Spring 2027 meets Mondays and Wednesdays. Meetings 01 to 15 cover the full set o
 | 16 | Wed, Mar 17 | Numbers You Already Use | Fractions, decimals, percents from survey counts; converting and rounding; "part of a whole" |
 | 17 | Mon, Mar 22 | Operations Inside Statistics Formulas | Signed numbers, order of operations, squares and square roots, evaluating expressions like (x − mean)² |
 | 18 | Wed, Mar 24 | Finding the Unknown | Solving linear equations; "what score do I need for a 75 average"; solving z = (x − mean)/SD for x |
-| 19 | Mon, Apr 5 | Ratios, Rates and Proportions | Rates per 1,000, percent change, comparing groups of different sizes, unit conversions |
+| 19 | Mon, Apr 5 | Ratios, Rates and Proportions | Rates per 1,000, percent change, comparing groups of different sizes, unit conversions, scientific notation (reading calculator and Python output such as 2.3E-5) |
 | 20 | Wed, Apr 7 | Functions and Graphs | Formulas and substitution; a line y = a + bx as a model; evaluate and interpret; Meaning of slope and intercept |
 | 21 | Mon, Apr 12 | Types of Data and How We Collect It | Categorical vs quantitative; observational study vs experiment; sampling methods and bias |
 | 22 | Wed, Apr 14 | Organizing Data in a Spreadsheet | Rows as cases, columns as variables; cleaning; SUM, AVERAGE, COUNT; sort and filter (paper version available) |

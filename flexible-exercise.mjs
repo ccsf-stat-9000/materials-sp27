@@ -240,9 +240,24 @@ const expandedResponseDirective = {
   },
 };
 
+// Content for the instructor copy only (for example, learning objectives).
+// Dropped from student copies, like expanded responses.
+const instructorOnlyDirective = {
+  name: 'instructor-only',
+  doc: 'Content shown only in instructor copies. Dropped when MYST_HIDE_SOLUTIONS is set.',
+  body: {
+    type: 'myst',
+    doc: 'The instructor-only content.',
+  },
+  run(data) {
+    if (HIDE_SOLUTIONS) return [];
+    return data.body ?? [];
+  },
+};
+
 const plugin = {
   name: 'Flexible Prompt/Expanded Response boxes',
-  directives: [promptDirective, expandedResponseDirective],
+  directives: [promptDirective, expandedResponseDirective, instructorOnlyDirective],
 };
 
 export default plugin;
